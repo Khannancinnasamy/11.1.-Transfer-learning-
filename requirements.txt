@@ -1,0 +1,5 @@
+# Tested approach: Python 3.9 - 3.11 (64-bit)
+tensorflow==2.15.1
+numpy<2
+opencv-python
+imutils
